@@ -24,5 +24,5 @@ Welcome to the DIY_NVG_ArduinoCode wiki!
 > > RST > > IO16
 
 
-6. If you want to change between left or right side you have to change in the code (file DIY_NVG.ino) in line 89 tft.setRotation(2); to  tft.setRotation(0);
+7. If you want to change between left or right side you have to change in the code (file DIY_NVG.ino) in line 89 tft.setRotation(2); to  tft.setRotation(0);
 
