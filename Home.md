@@ -14,7 +14,6 @@ Welcome to the DIY_NVG_ArduinoCode wiki!
 
 5. You have to change the in the folder "libraries\TFT_eSPI-master" the file User_Setup.h 
 6. The Display have the follwing connections
-
 >*Display --  ESP32
 >*VCC --  3.3V
 >*GND --  GND
